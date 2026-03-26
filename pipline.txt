@@ -1,0 +1,12 @@
+[Client]
+   ↓
+[Nginx]
+   ↓
+[FastAPI]
+   ↓
+[Docker]
+   ↓
+[Raspberry Pi]
+
++ Monitoring
+[Prometheus] → [Grafana]

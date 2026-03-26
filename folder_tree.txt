@@ -1,0 +1,11 @@
+web_dev/
+│
+├── app/
+│   ├── main.py
+│   └── requirements.txt
+│
+├── nginx/
+│   └── default.conf
+│
+├── docker-compose.yml
+└── Dockerfile
